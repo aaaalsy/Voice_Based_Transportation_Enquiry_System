@@ -1,0 +1,30 @@
+# ── Core web framework ────────────────────────────────────────────────────────
+flask==3.0.3
+flask-cors==4.0.1
+
+# ── Frontend ──────────────────────────────────────────────────────────────────
+streamlit==1.35.0
+pandas==2.2.2
+requests==2.32.2
+
+# ── Database ──────────────────────────────────────────────────────────────────
+mysql-connector-python==8.4.0
+
+# ── Voice: Speech-to-Text ─────────────────────────────────────────────────────
+SpeechRecognition==3.10.4
+pyaudio==0.2.14                # microphone support (may need portaudio on Linux)
+
+# ── Voice: Text-to-Speech ────────────────────────────────────────────────────
+gTTS==2.5.1                    # online TTS (preferred)
+pyttsx3==2.90                  # offline TTS fallback
+
+# ── NLP helpers ───────────────────────────────────────────────────────────────
+# (intent recognition uses only stdlib regex — no extra deps needed)
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1           # .env support
+gunicorn==22.0.0               # production WSGI server
+
+# ── Optional: Whisper STT (higher accuracy, offline) ─────────────────────────
+# openai-whisper==20231117       # uncomment to use Whisper instead of Google STT
+# torch==2.3.0                   # required by Whisper
